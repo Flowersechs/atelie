@@ -32,3 +32,7 @@ Antes de enviar à App Store:
 - acrescente um `PrivacyInfo.xcprivacy` declarando UserDefaults, usado pela galeria (motivo CA92.1). O app não coleta dados
 
 Sem Mac: hospede `dist/` em um endereço https, abra no Safari e use Compartilhar > Adicionar à Tela de Início.
+
+## Licença
+
+MIT (veja `LICENSE`). A fonte Gabarito, instalada pelo npm, usa a SIL Open Font License.

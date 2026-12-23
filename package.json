@@ -23,5 +23,6 @@
     "@capacitor/preferences": "^9.0.3",
     "@capacitor/share": "^9.0.3",
     "@fontsource-variable/gabarito": "^5.3.1"
-  }
+  },
+  "license": "MIT"
 }
