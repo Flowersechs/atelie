@@ -17,6 +17,14 @@ Jogo de criar personagens: corpo, rosto, cabelo, roupas, sapatos, acessórios e 
 
 Para criar uma peça, acrescente uma linha na lista da categoria. Não mude o `id` de peças que já existem: os personagens salvos apontam para ele.
 
+## Android
+
+O APK pronto está em [Releases](https://github.com/Flowersechs/atelie/releases). Para compilar:
+
+    npm run android  # gera android/app/build/outputs/apk/release/app-release.apk
+
+Precisa do JDK 21 (`JAVA_HOME`) e do Android SDK (`ANDROID_HOME`). A chave de assinatura fica fora do repositório, em `~/.config/atelie/`; sem ela, o APK sai com a chave de debug. A cada versão, aumente `versionCode` e `versionName` em `android/app/build.gradle`.
+
 ## iPhone
 
 O projeto do Xcode está em `ios/`. Em um Mac com Xcode:

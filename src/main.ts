@@ -1,5 +1,6 @@
 import '@fontsource-variable/gabarito';
 import './style.css';
+import { App } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { CABELOS, FRANJAS } from './cabelos';
 import { CENARIOS } from './cenarios';
@@ -327,6 +328,11 @@ addEventListener('keydown', (e) => {
   if (janela.open) return;
   if (e.key === 'Escape' && !galEl.hidden) mostrarGaleria(false);
   if (galEl.hidden && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); $(e.shiftKey ? '#refazer' : '#desfazer').click(); }
+});
+
+// Botão voltar do Android: fecha a janela, depois a galeria, e só então sai para a tela inicial.
+if (Capacitor.getPlatform() === 'android') void App.addListener('backButton', () => {
+  if (janela.open) janela.close(); else if (!galEl.hidden) mostrarGaleria(false); else void App.minimizeApp();
 });
 
 pintarTudo();
