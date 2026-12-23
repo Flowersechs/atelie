@@ -31,7 +31,9 @@ Antes de enviar à App Store:
 - troque `app.atelie.personagens` (em `capacitor.config.json` e no Xcode) por um identificador seu
 - acrescente um `PrivacyInfo.xcprivacy` declarando UserDefaults, usado pela galeria (motivo CA92.1). O app não coleta dados
 
-Sem Mac: hospede `dist/` em um endereço https, abra no Safari e use Compartilhar > Adicionar à Tela de Início.
+Sem Mac: abra https://flowersechs.github.io/atelie/ no Safari e use Compartilhar > Adicionar à Tela de Início. Depois de aberto uma vez, funciona sem internet (`public/sw.js`). A galeria do ícone é separada da do Safari.
+
+`npm run site` testa, compila e publica o site na branch `gh-pages`.
 
 ## Licença
 

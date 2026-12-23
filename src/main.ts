@@ -1,5 +1,6 @@
 import '@fontsource-variable/gabarito';
 import './style.css';
+import { Capacitor } from '@capacitor/core';
 import { CABELOS, FRANJAS } from './cabelos';
 import { CENARIOS } from './cenarios';
 import { CORPOS, PELES } from './corpo';
@@ -331,3 +332,5 @@ addEventListener('keydown', (e) => {
 pintarTudo();
 centralizar($('#abas').querySelector('[aria-pressed=true]'));
 void galeria.iniciar();
+// Só no site: o app do iPhone já traz tudo dentro, e o artifact do Claude não aceita service worker.
+if (import.meta.env.PROD && 'serviceWorker' in navigator && !(window as any).claude && !Capacitor.isNativePlatform()) navigator.serviceWorker.register('./sw.js').catch(() => {});
