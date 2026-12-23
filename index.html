@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ateliê</title>
+    <meta name="claude:search" content="Jogo de criar personagens em português: escolha corpo, rosto, cabelo, blusas, calças, shorts, saias, vestidos, sapatos, saltos e acessórios, mude cores e estampas e guarde cada personagem em uma galeria. Ilustração colorida, no estilo boneca de papel ou dress-up." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#7b1035" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ateliê" />
+    <link rel="apple-touch-icon" href="./icone.png" />
+    <link rel="icon" href="./icone.png" type="image/png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="palco" aria-label="Personagem">
+        <div id="fundo"></div>
+        <div id="boneco" role="img" aria-label="Seu personagem"></div>
+        <header>
+          <h1>Ateliê</h1>
+          <button id="abrirGaleria" class="chip"></button>
+        </header>
+        <div id="acoes">
+          <button id="desfazer" class="redondo" aria-label="Desfazer"></button>
+          <button id="refazer" class="redondo" aria-label="Refazer"></button>
+          <button id="surpresa" class="redondo" aria-label="Personagem surpresa"></button>
+        </div>
+        <button id="salvar" class="forte"></button>
+      </section>
+      <section id="painel" aria-label="Guarda-roupa">
+        <nav id="abas" class="fila" aria-label="Categorias"></nav>
+        <div id="secoes" class="fila"></div>
+        <div id="itens"></div>
+        <div id="tintas"></div>
+      </section>
+    </main>
+    <section id="galeria" hidden aria-label="Galeria"></section>
+    <dialog id="janela"></dialog>
+    <div id="aviso" role="status" aria-live="polite" popover="manual"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
